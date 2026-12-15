@@ -4,6 +4,8 @@
 
 🌐 **Portfolio with 20+ interactive demos:** [tomasriat.github.io](https://tomasriat.github.io) · [English](https://tomasriat.github.io/en/)
 
+📫 [tomasiriat@gmail.com](mailto:tomasiriat@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tomasriat/) · [CV (EN)](https://tomasriat.github.io/cv/tomas-riat-cv-en.pdf) · [CV (ES)](https://tomasriat.github.io/cv/tomas-riat-cv-es.pdf)
+
 ---
 
 ### What I do
