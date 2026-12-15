@@ -24,7 +24,7 @@
 | [**BarberAsist**](https://tomasriat.github.io/en/projects/barberasist/) | Multi-tenant SaaS for barbershops with isolation tests | Next.js 16 · Prisma 7 · PostgreSQL · Vitest |
 | [**GuardiaCore**](https://tomasriat.github.io/en/projects/guardia-core/) | White-label physical security SaaS (access control, patrols, billing per access point) | Next.js 16 · Prisma · PostgreSQL |
 
-➡️ [See all projects and try the demos](https://tomasriat.github.io/en/#demos)
+➡️ [See all projects and try the demos](https://tomasriat.github.io/en/#proyectos)
 
 > Most client work lives in private repositories. The portfolio shows each case anonymized, with recreated interactive demos.
 
