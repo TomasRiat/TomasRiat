@@ -1,6 +1,6 @@
 <h1>Hi, I'm Tomás Riat 👋</h1>
 
-**Full Stack Developer from Argentina.** I build SaaS products, multi-tenant platforms, admin systems and AI-powered automations — from the data model to production.
+**Full Stack Developer from Argentina, coding since 2021.** I build SaaS products, multi-tenant platforms, admin systems and AI-powered automations — from the data model to production.
 
 🌐 **Portfolio with 20+ interactive demos:** [tomasriat.github.io](https://tomasriat.github.io) · [English](https://tomasriat.github.io/en/)
 
@@ -53,6 +53,6 @@
 <details>
 <summary>🇦🇷 En español</summary>
 
-Soy desarrollador full stack en Argentina. Construyo SaaS, plataformas multi-tenant, sistemas de gestión y automatizaciones con IA, del modelo de datos a producción. En mi [portfolio](https://tomasriat.github.io) hay más de 20 proyectos con demos interactivas que se pueden usar sin salir de la página.
+Soy desarrollador full stack en Argentina y programo desde 2021. Construyo SaaS, plataformas multi-tenant, sistemas de gestión y automatizaciones con IA, del modelo de datos a producción. En mi [portfolio](https://tomasriat.github.io) hay más de 20 proyectos con demos interactivas que se pueden usar sin salir de la página.
 
 </details>
