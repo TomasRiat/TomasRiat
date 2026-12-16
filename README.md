@@ -1,4 +1,4 @@
-<h1>Hi, I'm Tomás Riat 👋</h1>
+<h1>Hi, I'm Tomas Riat 👋</h1>
 
 **Full Stack Developer from Argentina, coding since 2021.** I build SaaS products, multi-tenant platforms, admin systems and AI-powered automations — from the data model to production.
 
